@@ -2,11 +2,11 @@
 
 Free, browser-based tools for earthquake engineering: response spectrum calculation, ground-motion processing and spectrum scaling. Each tool is a single HTML page that runs entirely in the web browser — records are read from your computer and never uploaded, and nothing needs to be installed.
 
-**Live site:** <https://ozguryurdakul.github.io/seismic-tools/>
+**Web application:** <https://ozguryurdakul.github.io/seismic-tools/responsespectrum.html>
 
 | Tool | Version | Open | Documentation |
 |---|---|---|---|
-| **Response Spectrum Calculator** | v2.2 | [responsespectrum.html](https://ozguryurdakul.github.io/seismic-tools/responsespectrum.html) | [User Guide](https://ozguryurdakul.github.io/seismic-tools/docs/responsespectrum/ResponseSpectrumGUI_UserGuide.pdf) · [Technical Documentation](https://ozguryurdakul.github.io/seismic-tools/docs/responsespectrum/ResponseSpectrumGUI_TechnicalDocumentation.pdf) · [Verification Report](https://ozguryurdakul.github.io/seismic-tools/docs/responsespectrum/ResponseSpectrumGUI_VerificationReport.pdf) |
+| **Response Spectrum Calculator** | v2.2 | [responsespectrum.html](https://ozguryurdakul.github.io/seismic-tools/responsespectrum.html) | [User Guide](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_UserGuide.pdf) · [Technical Documentation](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_TechnicalDocumentation.pdf) · [Verification Report](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_VerificationReport.pdf) |
 | Ground Motion Processor | v1.0 | [groundmotion.html](https://ozguryurdakul.github.io/seismic-tools/groundmotion.html) | — |
 | Response Spectrum Scaling | v1.3.5 | [spectrascaling.html](https://ozguryurdakul.github.io/seismic-tools/spectrascaling.html) | — |
 
@@ -29,28 +29,32 @@ Computes the elastic **pseudo-spectral acceleration (PSa)**, **pseudo-spectral v
 
 | Document | Content |
 |---|---|
-| [User Guide](docs/responsespectrum/ResponseSpectrumGUI_UserGuide.pdf) | Purpose, users, inputs, outputs, functions and constraints, step by step with screenshots |
-| [Technical Documentation](docs/responsespectrum/ResponseSpectrumGUI_TechnicalDocumentation.pdf) | Architecture, input processing, equations and algorithms, data formats, testing and deployment |
-| [Verification Report](docs/responsespectrum/ResponseSpectrumGUI_VerificationReport.pdf) | Benchmarks, reference solutions, tolerances and results |
+| [User Guide](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_UserGuide.pdf) | Purpose, users, inputs, outputs, functions and constraints, step by step with screenshots |
+| [Technical Documentation](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_TechnicalDocumentation.pdf) | Architecture, input processing, equations and algorithms, data formats, testing and deployment |
+| [Verification Report](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_VerificationReport.pdf) | Benchmarks, reference solutions, tolerances and results |
 
-The LaTeX sources and figures are in [`docs/responsespectrum/`](docs/responsespectrum/). The same links are available from the **? Help** button in the application.
+The User Guide and the Technical Documentation are also linked from the **? Help** button in the application.
 
 ### Verification
 
-The code agrees with the reference MATLAB implementation (`ResponseSpectrumGUI.m` v3.2) to better than 10⁻¹² (relative) for all three methods, reproduces analytical and exact numerical solutions, and agrees with the response spectra published by AFAD for the sample record within 2 % between 0.2 and 4 s. See the [Verification Report](docs/responsespectrum/ResponseSpectrumGUI_VerificationReport.pdf); the test suite is in [`tests/responsespectrum/`](tests/responsespectrum/).
+The code agrees with the reference MATLAB implementation (`ResponseSpectrumGUI.m` v3.2) to better than 10⁻¹² (relative) for all three methods, reproduces analytical and exact numerical solutions, and agrees with the response spectra published by AFAD for the sample record within 2 % between 0.2 and 4 s. See the [Verification Report](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_VerificationReport.pdf).
 
 ---
 
 ## Repository structure
 
 ```
-responsespectrum.html          Response Spectrum Calculator
-groundmotion.html              Ground Motion Processor
-spectrascaling.html            Response Spectrum Scaling
-example_data.zip               Sample records, spectra and a design spectrum
-docs/responsespectrum/         User Guide, Technical Documentation, Verification Report (PDF + LaTeX)
-tests/responsespectrum/        Automated tests and reference data
-LICENSE                        MIT License
+responsespectrum.html                            Response Spectrum Calculator
+groundmotion.html                                Ground Motion Processor
+spectrascaling.html                              Response Spectrum Scaling
+example_data.zip                                 Sample records, spectra and a design spectrum
+ResponseSpectrumGUI_UserGuide.pdf                User Guide
+ResponseSpectrumGUI_TechnicalDocumentation.pdf   Technical Documentation
+ResponseSpectrumGUI_VerificationReport.pdf       Verification Report
+README_ResponseSpectrum.md                       This file
+RELEASE_NOTES_ResponseSpectrum.md                Release notes
+CITATION_ResponseSpectrum.cff                    Citation metadata
+LICENSE                                          MIT License
 ```
 
 To run a tool offline, download the HTML file and open it in a web browser (an internet connection is needed once to load the plotting library). To use the sample data, unzip `example_data.zip`.
@@ -62,7 +66,7 @@ To run a tool offline, download the HTML file and open it in a web browser (an i
 
 ## Licence
 
-Released under the [MIT License](LICENSE). © 2026 University of Pardubice.
+Released under the [MIT License](https://github.com/ozguryurdakul/seismic-tools/blob/main/LICENSE). © 2026 University of Pardubice.
 
 ## Funding
 
@@ -72,9 +76,9 @@ This software was developed within the framework of a project co-financed from t
 
 > Yurdakul, Ö. (2026). *ResponseSpectrumGUI v2.2: A web-based earthquake response spectrum calculator.* University of Pardubice. https://ozguryurdakul.github.io/seismic-tools/responsespectrum.html
 
-> Yurdakul, Ö. (2026). *ResponseSpectrumGUI v2.2 — User Guide.* University of Pardubice. https://ozguryurdakul.github.io/seismic-tools/docs/responsespectrum/ResponseSpectrumGUI_UserGuide.pdf
+> Yurdakul, Ö. (2026). *ResponseSpectrumGUI v2.2 — User Guide.* University of Pardubice. https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_UserGuide.pdf
 
-> Yurdakul, Ö. (2026). *ResponseSpectrumGUI v2.2 — Technical Documentation.* University of Pardubice. https://ozguryurdakul.github.io/seismic-tools/docs/responsespectrum/ResponseSpectrumGUI_TechnicalDocumentation.pdf
+> Yurdakul, Ö. (2026). *ResponseSpectrumGUI v2.2 — Technical Documentation.* University of Pardubice. https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_TechnicalDocumentation.pdf
 
 ## Support
 
