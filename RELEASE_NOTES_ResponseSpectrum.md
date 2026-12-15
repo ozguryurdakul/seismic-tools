@@ -6,8 +6,8 @@ Web application: <https://ozguryurdakul.github.io/seismic-tools/responsespectrum
 Licence: MIT · © 2026 University of Pardubice
 
 ### New
-- **Help button** in the header, with links to the User Guide and the Technical Documentation and how to cite them.
-- **Documentation** (PDF, repository root): [User Guide](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_UserGuide.pdf), [Technical Documentation](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_TechnicalDocumentation.pdf) and [Verification Report](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_VerificationReport.pdf); also [README](https://github.com/ozguryurdakul/seismic-tools/blob/main/README_ResponseSpectrum.md) and [citation metadata](https://github.com/ozguryurdakul/seismic-tools/blob/main/CITATION_ResponseSpectrum.cff).
+- **Help button** in the header, with links to the User Guide and the Technical Documentation, how to cite them, and the example data with the time step of each record.
+- **Documentation** (PDF, repository root): [User Guide](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_UserGuide.pdf), [Technical Documentation](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_TechnicalDocumentation.pdf) and [Verification Report](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_VerificationReport.pdf); also [README](https://github.com/ozguryurdakul/seismic-tools/blob/main/README.md) and [citation metadata](https://github.com/ozguryurdakul/seismic-tools/blob/main/CITATION_ResponseSpectrum.cff).
 - **Test suite** (kept with the source, available from the author on request): file reading, user input, computation, export, numerical benchmarks and an end-to-end browser test.
 - **Automatic time step and units**: read from the file header (AFAD `.asc`, PEER NGA `.AT2`, `DT = …` lines) or computed from a time column. A message below the dt field shows where the value came from:
   - green: read from the header or computed from a time column;
@@ -37,7 +37,7 @@ Licence: MIT · © 2026 University of Pardubice
 - File names were not escaped in the file table.
 
 ### Verification
-The numerical results are unchanged by this release. All three integration methods agree with the reference MATLAB implementation (`ResponseSpectrumGUI.m` v3.2) to better than 10⁻¹². The tool also reproduces analytical and exact numerical solutions, and agrees with the AFAD published spectra of the sample record within 2 % between 0.2 and 4 s. See the [Verification Report](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_VerificationReport.pdf).
+The numerical results are unchanged by this release. All three integration methods agree with the reference MATLAB implementation (`ResponseSpectrumGUI.m` v3.2) to better than 10⁻¹². The tool also reproduces analytical and exact numerical solutions, and agrees with the spectra published by AFAD for a recorded earthquake (station 6005, 13 March 2026) within 2 % between 0.2 and 4 s. See the [Verification Report](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_VerificationReport.pdf).
 
 ### Funding
 Technology Agency of the Czech Republic (TA ČR), SIGMA Programme, M.ERA-NET Cofund, project No. TQ05000005.

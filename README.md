@@ -37,7 +37,7 @@ The User Guide and the Technical Documentation are also linked from the **? Help
 
 ### Verification
 
-The code agrees with the reference MATLAB implementation (`ResponseSpectrumGUI.m` v3.2) to better than 10⁻¹² (relative) for all three methods, reproduces analytical and exact numerical solutions, and agrees with the response spectra published by AFAD for the sample record within 2 % between 0.2 and 4 s. See the [Verification Report](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_VerificationReport.pdf).
+The code agrees with the reference MATLAB implementation (`ResponseSpectrumGUI.m` v3.2) to better than 10⁻¹² (relative) for all three methods, reproduces analytical and exact numerical solutions, and agrees with the response spectra published by AFAD for a recorded earthquake (station 6005, 13 March 2026) within 2 % between 0.2 and 4 s. See the [Verification Report](https://github.com/ozguryurdakul/seismic-tools/blob/main/ResponseSpectrumGUI_VerificationReport.pdf).
 
 ---
 
@@ -47,17 +47,17 @@ The code agrees with the reference MATLAB implementation (`ResponseSpectrumGUI.m
 responsespectrum.html                            Response Spectrum Calculator
 groundmotion.html                                Ground Motion Processor
 spectrascaling.html                              Response Spectrum Scaling
-example_data.zip                                 Sample records, spectra and a design spectrum
+example_data.zip                                 11 sample records (PEER NGA-West2), their spectra and a design spectrum
 ResponseSpectrumGUI_UserGuide.pdf                User Guide
 ResponseSpectrumGUI_TechnicalDocumentation.pdf   Technical Documentation
 ResponseSpectrumGUI_VerificationReport.pdf       Verification Report
-README_ResponseSpectrum.md                       This file
+README.md                                        This file
 RELEASE_NOTES_ResponseSpectrum.md                Release notes
 CITATION_ResponseSpectrum.cff                    Citation metadata
 LICENSE                                          MIT License
 ```
 
-To run a tool offline, download the HTML file and open it in a web browser (an internet connection is needed once to load the plotting library). To use the sample data, unzip `example_data.zip`.
+To run a tool offline, download the HTML file and open it in a web browser (an internet connection is needed once to load the plotting library). To use the sample data, unzip `example_data.zip`. The records in `sample_earthquake_data` are one acceleration column in g without a time column: set the units to g and enter the time step listed under **? Help** in the application.
 
 ## Authors and owner
 
